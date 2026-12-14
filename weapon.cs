@@ -1,6 +1,9 @@
 using UniryEngine;
+using ItemSystem;
 
-class Weapon : Item
+namespace ItemSystem
+{
+    class Weapon : Item
 {
     public Weapon(string name, Sprite icon, int damage, float range)
     {
@@ -18,4 +21,5 @@ class Weapon : Item
         // Implement weapon usage logic here
         Debug.Log($"Using weapon: {itemName} with damage: {damage} and range: {range}");
     }
+}
 }

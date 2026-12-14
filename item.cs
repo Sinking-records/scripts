@@ -1,7 +1,8 @@
 using UniryEngine;
 
-
-abstract class Item : MonoBehaviour
+namespace ItemSystem
+{
+    abstract class Item : MonoBehaviour
 {
     public string itemName;
     public Sprite itemIcon;
@@ -10,4 +11,5 @@ abstract class Item : MonoBehaviour
 
     public abstract void Use();
     
+}
 }
